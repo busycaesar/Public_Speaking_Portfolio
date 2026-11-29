@@ -21,7 +21,7 @@ Tech talks and workshops I’ve given at meetups, conferences, and community eve
 ## Gen AI and Agentic AI - Full day Hands on Workshop with Certificate
 ### Events Details
   - [User Group: GDG Cloud Toronto](https://gdg.community.dev/gdg-cloud-toronto/)
-  - [Location: TBD](#)
+  - [Location: OneEleven](https://maps.app.goo.gl/8qik6iims7e3svmx9)
   - [Event Details Page](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-gen-ai-and-agentic-ai-full-day-hands-on-workshop-with-certificate/)
 ### Presentation Details
   - [Presentation Slides](#)
