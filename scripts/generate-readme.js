@@ -38,6 +38,17 @@ function eventsSectionHeading(title) {
     : "### Events Details";
 }
 
+// Today's date as YYYY-MM-DD in UTC, matching the workflow's UTC cron.
+const TODAY = new Date().toISOString().slice(0, 10);
+
+// Sets status from the date: "upcoming" through the end of the event's date (UTC),
+// "past" afterwards. Undated events keep whatever status they already have.
+function updateStatus(e) {
+  if (e.date) {
+    e.status = e.date >= TODAY ? "upcoming" : "past";
+  }
+}
+
 function renderEngagement(e) {
   const lines = [];
   const titleSuffix = e.status === "upcoming" ? " `Upcoming`" : "";
@@ -62,6 +73,12 @@ function renderEngagement(e) {
 function main() {
   const raw = fs.readFileSync(ENGAGEMENTS_PATH, "utf8");
   const engagements = JSON.parse(raw);
+
+  engagements.forEach(updateStatus);
+  const updatedRaw = JSON.stringify(engagements, null, 2) + "\n";
+  if (updatedRaw !== raw) {
+    fs.writeFileSync(ENGAGEMENTS_PATH, updatedRaw, "utf8");
+  }
 
   const header = [
     "# Public Speaking Portfolio",
