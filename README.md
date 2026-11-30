@@ -24,7 +24,7 @@ Tech talks and workshops I’ve given at meetups, conferences, and community eve
   - [Location: OneEleven](https://maps.app.goo.gl/8qik6iims7e3svmx9)
   - [Event Details Page](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-gen-ai-and-agentic-ai-full-day-hands-on-workshop-with-certificate/)
 ### Presentation Details
-  - [Presentation Slides](#)
+  - [Presentation Slides](https://docs.google.com/presentation/d/18PQ7p8FV77n6MknrJVvEkHAWfalPoxrEh2ZmYAe8vu8)
   - [Code and Documentation](https://partner.skills.google/catalog_lab/31750)
 ### After Event Photos
   - [LinkedIn](#)
