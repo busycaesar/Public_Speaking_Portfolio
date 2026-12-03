@@ -27,8 +27,8 @@ Tech talks and workshops I’ve given at meetups, conferences, and community eve
   - [Presentation Slides](https://docs.google.com/presentation/d/18PQ7p8FV77n6MknrJVvEkHAWfalPoxrEh2ZmYAe8vu8)
   - [Code and Documentation](https://partner.skills.google/catalog_lab/31750)
 ### After Event Photos
-  - [LinkedIn](#)
-  - [X](#)
+  - [LinkedIn](https://lnkd.in/p/gTJQi9td)
+  - [X](https://x.com/busycaesar/status/2127604817061417057)
 
 ---
 
@@ -55,7 +55,7 @@ Tech talks and workshops I’ve given at meetups, conferences, and community eve
   - [Presentation Slides](https://docs.google.com/presentation/d/172fmoEKcjz-x7T6T8QOAYHwuA0mGu5imZqUHIjbqNaQ)
   - [Code and Documentation](https://github.com/busycaesar/LoRA/blob/Master/google-gemma/gemma-output.ipynb)
 ### After Event Photos
-  - [LinkedIn](https://www.linkedin.com/posts/busycaesar_devfest2026-devfesttoronto-share-7527914113411354625-kx93)
+  - [LinkedIn](https://lnkd.in/p/g56x9s5Z)
   - [X](https://x.com/busycaesar/status/2122515066457329885)
 
 ---
@@ -69,6 +69,7 @@ Tech talks and workshops I’ve given at meetups, conferences, and community eve
   - [Presentation Slides](https://1drv.ms/p/c/76dcfc18af391fdd/IQCfSW5z5uw2RYXgt9LhOxXQAZHoJcGPjLqB9A2c1adaY8w)
   - [Code and Documentation](https://github.com/busycaesar/Attention_Attention_Everywhere/blob/d26766957aca4a9bb7ed7cb3a4fc0a831e72d6c8/QKV-output.ipynb)
 ### After Event Photos
+  - [Session Recording](https://youtu.be/lGSzyBHCKnU)
   - [LinkedIn](https://www.linkedin.com/posts/busycaesar_devfest-devfestmtl-gdgmontreal-ugcPost-7525740451715387392-643J)
   - [X](https://x.com/busycaesar/status/2119977085729173562)
 
