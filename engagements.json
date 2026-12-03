@@ -14,6 +14,7 @@
     "eventPage": "https://www.developerweek.com/",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/IQC24MJxCJsdTL1qtHg8uMtOAYWp0X5v0ZfeL155xjBsVkE?e=7YzClE",
     "code": "https://github.com/busycaesar/Attention_Attention_Everywhere",
+    "coverPhoto": null,
     "afterEvent": {
       "linkedin": null,
       "x": null,
@@ -35,6 +36,7 @@
     "eventPage": "https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-gen-ai-and-agentic-ai-full-day-hands-on-workshop-with-certificate/",
     "slides": "https://docs.google.com/presentation/d/18PQ7p8FV77n6MknrJVvEkHAWfalPoxrEh2ZmYAe8vu8",
     "code": "https://partner.skills.google/catalog_lab/31750",
+    "coverPhoto": null,
     "afterEvent": {
       "linkedin": null,
       "x": null,
@@ -56,6 +58,7 @@
     "eventPage": "https://guild.host/events/techtalk-inperson-november-mdyshj",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/IQAfe3B4z8wVRaFdhy1oXzdsAXUd6qEF4eXc8wiCSCCfCv4",
     "code": "https://github.com/busycaesar/Attention_Attention_Everywhere/blob/Master/QKV.ipynb",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D5622AQFkiTMM-y7zvQ/feedshare-shrink_1280/B56aId5rPVGUAI-/0/1795797988536?e=1798070400&v=beta&t=_vh3CTw3Z92taS7pK_FUPPd3o8KiTJzLEhJDF496Sms",
     "afterEvent": {
       "linkedin": "https://lnkd.in/p/g7ukkjnR",
       "x": "https://x.com/busycaesar/status/2126372975373128190",
@@ -77,6 +80,7 @@
     "eventPage": "http://gdg.community.dev/events/details/google-gdg-toronto-presents-devfest-toronto-build-secure-scale-developers-and-builders-in-the-agentic-era-1/cohost-gdg-toronto/",
     "slides": "https://docs.google.com/presentation/d/172fmoEKcjz-x7T6T8QOAYHwuA0mGu5imZqUHIjbqNaQ",
     "code": "https://github.com/busycaesar/LoRA/blob/Master/google-gemma/gemma-output.ipynb",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D5622AQGUaAsf4Howhg/feedshare-shrink_1280/B56aHiF.mDKAAI-/0/1794794584446?e=1798070400&v=beta&t=6_6Dj9p7_XjvoWnMPfcauvTVFcusBgZDc9R3LtfD8Og",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_devfest2026-devfesttoronto-share-7527914113411354625-kx93",
       "x": "https://x.com/busycaesar/status/2122515066457329885",
@@ -98,6 +102,7 @@
     "eventPage": "https://devfest.gdgmontreal.com/en/",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/IQCfSW5z5uw2RYXgt9LhOxXQAZHoJcGPjLqB9A2c1adaY8w",
     "code": "https://github.com/busycaesar/Attention_Attention_Everywhere/blob/d26766957aca4a9bb7ed7cb3a4fc0a831e72d6c8/QKV-output.ipynb",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D5622AQGnDoSIbUULqA/feedshare-shrink_1280/B56aHDNDzpGUAI-/0/1794276344072?e=1798070400&v=beta&t=LVWxSR5bUv1WUPd3PObCz6I90GHzsu5lenI0gAy5sSM",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_devfest-devfestmtl-gdgmontreal-ugcPost-7525740451715387392-643J",
       "x": "https://x.com/busycaesar/status/2119977085729173562",
@@ -119,6 +124,7 @@
     "eventPage": "https://www.meetup.com/midotnet/events/314783429/",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/IQBClYO9guiNQr36QF2iffagAbRijzBwGRm99sSMmZqLVW0",
     "code": "https://github.com/busycaesar/Embeddings_And_Cosine_Similarity/blob/Master/Azure/README.md",
+    "coverPhoto": null,
     "afterEvent": {
       "linkedin": null,
       "x": null,
@@ -140,6 +146,7 @@
     "eventPage": "https://www.orlandocodecamp.com",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/IQBClYO9guiNQr36QF2iffagAbRijzBwGRm99sSMmZqLVW0",
     "code": "https://github.com/busycaesar/Embeddings_And_Cosine_Similarity/blob/Master/Azure/README.md",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4D22AQGPDmi0aEIhcw/feedshare-shrink_800/B4DZ2Jqf1NG0Ac-/0/1776131112709?e=1798070400&v=beta&t=P1rEB9NFuAZb6VhBAPyI9F3yVs8hW8wV27cq-fJOHEk",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_orlandocodecamp-onetug-aibutmath-activity-7449633838256865280-7Tdw",
       "x": "https://x.com/busycaesar/status/2043869178151530801",
@@ -161,6 +168,7 @@
     "eventPage": "https://globalai.community/chapters/toronto/events/agentcon-toronto/",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/IQBzzDdGVvCZTIfv2_jIo8uiAbUWVlXSplnOWDFfbJYZR9o",
     "code": "https://github.com/busycaesar/Embeddings_And_Cosine_Similarity/blob/Master/AgentCon%20-%20Toronto/README.md",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4E22AQHlHjpM0aOTcQ/feedshare-shrink_1280/B4EZzypInDHQAM-/0/1773597400406?e=1798070400&v=beta&t=oX3XkzLcyqE6zpHxzuHikKC0SOXRG60iaPGHrIlnIyk",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_agentcon-agentcontoronto-microsoft-activity-7439006679461126144-dFnf",
       "x": "https://x.com/busycaesar/status/2033243121186906402",
@@ -182,6 +190,7 @@
     "eventPage": "https://www.meetup.com/mongodb-usergroup-toronto/events/312993741",
     "slides": "https://docs.google.com/presentation/d/161iMu5kQcTlKH9TxmPFIsHWESJws8672_MMTHctCPcI",
     "code": "https://github.com/busycaesar/MongoDB_RAG_Skill_Badge/blob/Master/documentation.md",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4E22AQEFgZyWcIbYdQ/feedshare-shrink_800/B4EZy.AItBJYAg-/0/1772714233177?e=1798070400&v=beta&t=0Ic_To08i602DuILCgUYGKpg696gMICT4Y5Cgkw4FmA",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_rag-mongodb-ai-activity-7435302449340555264-Ljyl",
       "x": "https://x.com/busycaesar/status/202953634917108951",
@@ -203,6 +212,7 @@
     "eventPage": "https://guild.host/events/techtalk-inperson-february-zwj11k",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/IQD4be5UPFnoQ7qKpWtZeVP5Aa4CZbS9PYQLbP7agLrput8",
     "code": "https://github.com/busycaesar/Embeddings_And_Cosine_Similarity/blob/Master/TorontoJS/README.md",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4E22AQEOC_chjg-gVA/feedshare-shrink_800/B4EZyW7tKJIQAg-/0/1772058763525?e=1798070400&v=beta&t=aNu63l4uN9hfJ-r1jk-9WvBKR924WWvWtsPCg_fpHQo",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_techtalk-artificialintelligence-machinelearning-activity-7432553168858669056-sHCX/",
       "x": "https://x.com/busycaesar/status/2026811787304161772",
@@ -224,6 +234,7 @@
     "eventPage": "https://gdg.community.dev/events/details/google-gdg-toronto-presents-the-math-of-cosine-similarity/",
     "slides": "https://docs.google.com/presentation/d/1vcLzIfv3XSpXUvyN_0ZZGPWDUEJxytWhZm7Nj1Enf7U",
     "code": "https://github.com/busycaesar/Embeddings_And_Cosine_Similarity/blob/Master/Google/README.md",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4E22AQGjTfmo4582YQ/feedshare-shrink_1280/B4EZqjX0NHIoAw-/0/1763677584119?e=1798070400&v=beta&t=U2A0M79FItVh0V6_XPqHYqjjRWnJNjRtJqzHxVpLv4c",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_yesterday-i-had-the-opportunity-to-speak-activity-7397400312397062144-klKl",
       "x": "https://x.com/busycaesar/status/1991648711332483147",
@@ -245,6 +256,7 @@
     "eventPage": "https://gdg.community.dev/events/details/google-gdg-london-presents-google-devfest-2025-london-building-safe-secure-and-scalable-solutions-with-ai-and-cloud",
     "slides": "https://docs.google.com/presentation/d/1ulgD_lsTzcO00j7-6wkWlx0Q2gpheMUntT5-14NI6yY",
     "code": "https://github.com/busycaesar/Embeddings_And_Cosine_Similarity/blob/Master/Google/README.md",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4E22AQHz_U8ZzalVXg/feedshare-shrink_1280/B4EZmSp9FUIUAs-/0/1759102097804?e=1798070400&v=beta&t=Ye8zLbgZJYl0y6dJHaJkxeibTdHRqHzkn6s-bcPcsS8",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_googledevfest-gdglondon-googledevelopers-activity-7378208972882997248-0oN4",
       "x": "https://x.com/busycaesar/status/1972444223233274032",
@@ -266,6 +278,7 @@
     "eventPage": "https://www.meetup.com/toronto-mongodb-usergroup/events/308305501",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/EVaPu-2YINZLlwBiDoktN9MBN8SBHsm1OZapNNt4g8Wsdw?e=fhD4Gm",
     "code": "https://github.com/busycaesar/Embeddings_Cosine_Similarity/tree/Master/MongoDB",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4E22AQG5LYOmEVF0XA/feedshare-shrink_800/B4EZgRCwKOGcAk-/0/1752632593467?e=1798070400&v=beta&t=tmEgpmoHX-SyXr5w4OMkUgiT3n1iX4VaZQ1fiadi3OQ",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_mongodb-vectorsearch-developercommunity-activity-7351073936593297408-uc7q",
       "x": "https://x.com/busycaesar/status/1945309461062537535",
@@ -287,6 +300,7 @@
     "eventPage": "https://guild.host/events/tech-talk-inperson-may-6f48pj",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/ETXZK8PPZblLlso-7EazEtMBlhOid3-d5hCvUvlgblcVyg?e=4cVO4Y",
     "code": "https://github.com/busycaesar/Model_Context_Protocol/tree/Master/firebase-node",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4E22AQGA2jfmow6eXQ/feedshare-shrink_800/B4EZbZ6zcMHAAg-/0/1747412797962?e=1798070400&v=beta&t=OER1UlnY3Tt4HkJvymet93HD8au8VdzlDy1Yh1FWjbw",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_torontojs-techtalk-ai-activity-7329180516807491584-BUMw",
       "x": "https://x.com/busycaesar/status/1923416635483869532",
@@ -308,6 +322,7 @@
     "eventPage": "https://developer.microsoft.com/en-us/reactor/events/25513",
     "slides": "https://1drv.ms/p/c/76dcfc18af391fdd/ET2sVpwa9_ZGpsvOdOd2KYQBPIh4p8EK-LpWYiH9edWJFw?e=NJLeqC",
     "code": "https://github.com/busycaesar/Model_Context_Protocol/tree/Master/github",
+    "coverPhoto": "https://media.licdn.com/dms/image/v2/D4E22AQEPyAvocbepzw/feedshare-shrink_800/B4EZa9MeK5HIAg-/0/1746930885794?e=1798070400&v=beta&t=xPPHsHC6zWnHcqETZTVwFUTLDH76od8ik58kwrUCLF0",
     "afterEvent": {
       "linkedin": "https://www.linkedin.com/posts/busycaesar_globalazure-azurebootcamp-githubcopilot-activity-7327159234872184832-22HE",
       "x": "https://x.com/busycaesar/status/1921395346686538187",
