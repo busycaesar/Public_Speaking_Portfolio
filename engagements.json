@@ -23,6 +23,28 @@
   },
   {
     "title": "Gen AI and Agentic AI - Full day Hands on Workshop with Certificate",
+    "status": "upcoming",
+    "date": "2026-12-11",
+    "userGroup": {
+      "name": "GDG Cloud Toronto",
+      "url": "https://gdg.community.dev/gdg-cloud-toronto/"
+    },
+    "location": {
+      "name": "Toronto Pavilion",
+      "url": "https://maps.app.goo.gl/pML5pDS1WQHw7BKG9"
+    },
+    "eventPage": "https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-google-developer-group-devfest-toronto-2026/",
+    "slides": "https://docs.google.com/presentation/d/172fmoEKcjz-x7T6T8QOAYHwuA0mGu5imZqUHIjbqNaQ",
+    "code": "https://github.com/busycaesar/LoRA/blob/Master/google-gemma/gemma-output.ipynb",
+    "coverPhoto": null,
+    "afterEvent": {
+      "linkedin": null,
+      "x": null,
+      "youtube": null
+    }
+  },
+  {
+    "title": "Gen AI and Agentic AI - Full day Hands on Workshop with Certificate",
     "status": "past",
     "date": "2026-11-28",
     "userGroup": {
