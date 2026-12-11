@@ -18,6 +18,20 @@ Tech talks and workshops I’ve given at meetups, conferences, and community eve
 
 ---
 
+## Google Developer Group DevFest Toronto 2026 `Upcoming`
+### Events Details
+  - [User Group: GDG Cloud Toronto](https://gdg.community.dev/gdg-cloud-toronto/)
+  - [Location: Toronto Pavilion](https://maps.app.goo.gl/pML5pDS1WQHw7BKG9)
+  - [Event Details Page](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-google-developer-group-devfest-toronto-2026/)
+### Presentation Details
+  - [Presentation Slides](https://docs.google.com/presentation/d/172fmoEKcjz-x7T6T8QOAYHwuA0mGu5imZqUHIjbqNaQ)
+  - [Code and Documentation](https://github.com/busycaesar/LoRA/blob/Master/google-gemma/gemma-output.ipynb)
+### After Event Photos
+  - [LinkedIn](#)
+  - [X](#)
+
+---
+
 ## Gen AI and Agentic AI - Full day Hands on Workshop with Certificate
 ### Events Details
   - [User Group: GDG Cloud Toronto](https://gdg.community.dev/gdg-cloud-toronto/)
