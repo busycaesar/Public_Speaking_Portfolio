@@ -1,6 +1,7 @@
 [
   {
     "title": "DeveloperWeek 2027",
+    "type": "presentation",
     "status": "upcoming",
     "date": "2027-02-09",
     "userGroup": {
@@ -23,6 +24,7 @@
   },
   {
     "title": "Google Developer Group DevFest Toronto 2026",
+    "type": "workshop",
     "status": "upcoming",
     "date": "2026-12-11",
     "userGroup": {
@@ -45,6 +47,7 @@
   },
   {
     "title": "Gen AI and Agentic AI - Full day Hands on Workshop with Certificate",
+    "type": "workshop",
     "status": "past",
     "date": "2026-11-28",
     "userGroup": {
@@ -67,6 +70,7 @@
   },
   {
     "title": "TechTalk (In-Person) - November 2026",
+    "type": "presentation",
     "status": "past",
     "date": "2026-11-24",
     "userGroup": {
@@ -89,6 +93,7 @@
   },
   {
     "title": "DevFest Toronto: Build, Secure, Scale: Developers and Builders in the Agentic Era",
+    "type": "presentation",
     "status": "past",
     "date": "2026-11-15",
     "userGroup": {
@@ -111,6 +116,7 @@
   },
   {
     "title": "DevFest MTL '26",
+    "type": "presentation",
     "status": "past",
     "date": "2026-11-06",
     "userGroup": {
@@ -133,6 +139,7 @@
   },
   {
     "title": "MI.NET — Dev J. Shah - Cosine Similarity with Azure AI Search & Azure AI Foundry",
+    "type": "presentation",
     "status": "past",
     "date": "2026-09-24",
     "userGroup": {
@@ -155,6 +162,7 @@
   },
   {
     "title": "Orlando Code Camp",
+    "type": "presentation",
     "status": "past",
     "date": "2026-04-11",
     "userGroup": {
@@ -177,6 +185,7 @@
   },
   {
     "title": "AgentCon - Toronto",
+    "type": "presentation",
     "status": "past",
     "date": "2026-03-14",
     "userGroup": {
@@ -199,6 +208,7 @@
   },
   {
     "title": "MongoDB Meetup: Retrieval-Augmented Generation Skill Badge",
+    "type": "presentation",
     "status": "past",
     "date": "2026-03-04",
     "userGroup": {
@@ -221,6 +231,7 @@
   },
   {
     "title": "TechTalk (In-Person) - February 2026",
+    "type": "presentation",
     "status": "past",
     "date": "2026-02-01",
     "userGroup": {
@@ -243,6 +254,7 @@
   },
   {
     "title": "The Math of Cosine Similarity",
+    "type": "presentation",
     "status": "past",
     "date": "2025-11-19",
     "userGroup": {
@@ -265,6 +277,7 @@
   },
   {
     "title": "Google DevFest 2025 London: Building Safe, Secure, and Scalable Solutions with AI and Cloud",
+    "type": "presentation",
     "status": "past",
     "date": "2025-09-27",
     "userGroup": {
@@ -287,6 +300,7 @@
   },
   {
     "title": "Toronto MongoDB Community Meetup: Vector Search",
+    "type": "presentation",
     "status": "past",
     "date": "2025-07-15",
     "userGroup": {
@@ -309,6 +323,7 @@
   },
   {
     "title": "Tech Talk (In-Person) - May 2025",
+    "type": "presentation",
     "status": "past",
     "date": "2025-05-01",
     "userGroup": {
@@ -331,6 +346,7 @@
   },
   {
     "title": "Global Azure Bootcamp - Toronto 2025",
+    "type": "presentation",
     "status": "past",
     "date": "2025-05-10",
     "userGroup": {
