@@ -18,7 +18,7 @@ Tech talks and workshops I’ve given at meetups, conferences, and community eve
 
 ---
 
-## Google Developer Group DevFest Toronto 2026 `Upcoming`
+## Google Developer Group DevFest Toronto 2026
 ### Events Details
   - [User Group: GDG Cloud Toronto](https://gdg.community.dev/gdg-cloud-toronto/)
   - [Location: Toronto Pavilion](https://maps.app.goo.gl/pML5pDS1WQHw7BKG9)
