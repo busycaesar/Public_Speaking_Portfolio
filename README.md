@@ -27,8 +27,8 @@ Tech talks and workshops I’ve given at meetups, conferences, and community eve
   - [Presentation Slides](https://docs.google.com/presentation/d/172fmoEKcjz-x7T6T8QOAYHwuA0mGu5imZqUHIjbqNaQ)
   - [Code and Documentation](https://github.com/busycaesar/LoRA/blob/Master/google-gemma/gemma-output.ipynb)
 ### After Event Photos
-  - [LinkedIn](#)
-  - [X](#)
+  - [LinkedIn](https://lnkd.in/p/geEjVE9k)
+  - [X](https://x.com/busycaesar/status/2132815960100807156)
 
 ---
 
